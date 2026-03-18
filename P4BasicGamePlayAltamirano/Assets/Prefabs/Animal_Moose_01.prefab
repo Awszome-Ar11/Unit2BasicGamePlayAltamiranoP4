@@ -451,6 +451,9 @@ GameObject:
   - component: {fileID: 1733627532509141942}
   - component: {fileID: 6209951451573128011}
   - component: {fileID: 7473681589683877989}
+  - component: {fileID: -4408781951558096059}
+  - component: {fileID: 6544957265662635424}
+  - component: {fileID: 3768852156111207168}
   m_Layer: 0
   m_Name: Animal_Moose_01
   m_TagString: Untagged
@@ -518,6 +521,51 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 10
+--- !u!65 &-4408781951558096059
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5664144094873600988}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.30376774, y: 0.6610773, z: 0.8672302}
+  m_Center: {x: -0.022443121, y: 0.16946249, z: -0.06638553}
+--- !u!114 &6544957265662635424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5664144094873600988}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8298d58710861f408831b1d9824a28d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &3768852156111207168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5664144094873600988}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaa9c57d8b6a812499b61ade48ee67f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &5715069453170179081
 GameObject:
   m_ObjectHideFlags: 0
