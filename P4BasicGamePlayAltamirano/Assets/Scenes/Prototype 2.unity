@@ -810,7 +810,7 @@ MonoBehaviour:
   - {fileID: 1346916260684664957, guid: 8f5af3fa4bcd444459dd01d37c7957da, type: 3}
   - {fileID: 5664144094873600988, guid: ba82155020189c24ba7219e3f8ba6b36, type: 3}
   sideSpawnMinZ: 3
-  sideSpawnMaxZ: 15
+  sideSpawnMaxZ: 15.1
   sideSpawnX: 20
 --- !u!4 &1741670485
 Transform:
